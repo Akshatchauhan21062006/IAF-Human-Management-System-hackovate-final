@@ -1,0 +1,12 @@
+# Node modules
+node_modules/
+
+# Build output
+dist/
+.vite/
+
+# Environment files
+.env
+
+# Log files
+*.log
